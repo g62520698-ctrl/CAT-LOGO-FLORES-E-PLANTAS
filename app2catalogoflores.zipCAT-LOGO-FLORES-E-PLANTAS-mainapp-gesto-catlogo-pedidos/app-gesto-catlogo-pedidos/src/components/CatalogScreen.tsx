@@ -608,7 +608,7 @@ function ProductCard({ p, inCartQty, isAdmin, canOrder, lastQty, onEdit, onDelet
               >
                 {lastDay
                   ? '🔥 Oferta — último dia!'
-                  : p.validade_oferta ? `🏷️ Oferta até ${formatOfferDate(p.validade_oferta)}` : '🏷️ Oferta'}
+                  : p.validade_oferta ? `🏷️ Oferta ${formatOfferDate(p.validade_oferta)}` : '🏷️ Oferta'}
               </span>
             )}
             {offerEnded && (
